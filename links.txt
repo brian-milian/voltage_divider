@@ -1,0 +1,5 @@
+Links to the distributer websites of each electrical component used in this voltage divider circuit:
+***Note: All components are from LCSC Electronics
+1kΩ resistor: https://www.lcsc.com/product-detail/C410696.html?s_z=n_q_C410696&globalKeyword=C410696
+3kΩ resistor: https://www.lcsc.com/product-detail/C410637.html?s_z=n_q_C410637&globalKeyword=C410637
+Input/Output terminal block connector: https://www.lcsc.com/product-detail/C474881.html?s_z=n_q_C474881&globalKeyword=C474881
