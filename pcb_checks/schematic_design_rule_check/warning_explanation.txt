@@ -1,0 +1,4 @@
+We ran a design rule check on our pcb schematic. It displays an error because it has seen that our custom 
+footprint does not match the supplier footprint. We updated the footprint because we noticed the body length of 
+the through-hole resistors, R1 (3k resistor) and R2 (1k resistor), were really similar to the pin-pitch of their 
+footprints. We do not want to add stress to the resistors when bending their leads for soldering. 
