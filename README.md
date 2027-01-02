@@ -260,9 +260,6 @@ The objective was to provide sufficient clearance for the component leads while 
   <img src="images/pcb_routing.png" width="600" alt="PCB Layout and Routing">
 </p>
 
-> [!NOTE]
-> The current Revision 1.0 layout and 3D views show a silkscreen label of 12 V at J1. This is an existing board marking, not the calculated input voltage for the four scenarios or a requirement of the resistive circuit. The schematic identifies this connection as VIN. Updating the silkscreen to VIN before fabrication would better reflect the variable-input analysis.
-
 ## PCB Design Verification
 
 I completed schematic design rule checks, PCB design rule checks, and both PCB and SMT design for manufacturing analyses to learn how a PCB design is reviewed before fabrication and assembly.
