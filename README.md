@@ -250,8 +250,14 @@ The objective was to provide sufficient clearance for the component leads while 
 | Resistor Lead Spacing | 10.16 mm |
 | Resistor Drill Hole Diameter | 0.9 mm |
 | Resistor Pad Diameter | 1.6 mm |
+| Resistor Pad Annular Ring | 0.35 mm |
 | Terminal Block Lead Spacing | 5.0 mm |
 | Terminal Block Drill Hole Diameter | 1.3 mm |
+| Terminal Block Round Pad Diameter | 2.2 mm |
+| Terminal Block Square Pad Height & Length | 2.2 mm |
+| Terminal Block Round Pad Annular Ring | 0.45 mm |
+| Terminal Block Square Pad Annular Ring | 0.45 mm |
+| Terminal Block Square Pad Corner | 0.9056 mm |
 | Nominal PCB Thickness | 1.6 mm |
 
 ### PCB Routing
