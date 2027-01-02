@@ -1,3 +1,0 @@
-2026-12-31 09:09:12[Info] : Start Design Rule Checking.
-2026-12-31 09:09:12[Warn] : Component attributes does not match the Supplier Part, It is recommended to use Device Standardization: : J1($1I2),J2($1I3),R1($1I5),R2($1I6)
-2026-12-31 09:09:12[Info] : Finish Design Rule Checking. Fatal Error: 0, Error: 0, Warning: 1, Info: 0.
